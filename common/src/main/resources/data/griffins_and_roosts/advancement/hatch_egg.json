@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:find_egg",
+  "display": {
+    "icon": {
+      "id": "minecraft:slime_ball"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.hatch_egg"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.hatch_egg.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "hatch": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "hatch"
+      }
+    }
+  }
+}

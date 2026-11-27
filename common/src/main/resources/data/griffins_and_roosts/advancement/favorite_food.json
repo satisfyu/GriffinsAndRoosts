@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:feed_griffin",
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_salmon"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.favorite_food"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.favorite_food.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "favorite": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "feed_favorite"
+      }
+    }
+  }
+}

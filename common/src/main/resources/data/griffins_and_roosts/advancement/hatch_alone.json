@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:hatch_egg",
+  "display": {
+    "icon": {
+      "id": "minecraft:white_wool"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.hatch_alone"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.hatch_alone.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "hatch": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "hatch_alone"
+      }
+    }
+  }
+}

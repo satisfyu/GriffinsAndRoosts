@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:griffin_feather"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.root"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/spruce_planks.png"
+  },
+  "criteria": {
+    "feather": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "griffins_and_roosts:griffin_feather"
+          }
+        ]
+      }
+    },
+    "feed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "griffins_and_roosts:griffin_feed"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feather",
+      "feed"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "parent": "griffins_and_roosts:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.spot_griffin"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.spot_griffin.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "spyglass": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:spyglass"
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "looking_at": {
+                  "type": "griffins_and_roosts:griffin"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

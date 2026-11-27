@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "griffins_and_roosts",
+  "version": "${version}",
+  "name": "[Let's Do] Griffins & Roosts",
+  "description": "Tame wild Griffins, saddle them up and take to the skies.",
+  "authors": [
+    "satisfy"
+  ],
+  "contact": {
+    "homepage": "https://www.lets-do.ch",
+    "issues": "https://github.com/satisfyu/Let-s-Do-Hub"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.satisfy.griffins_and_roosts.fabric.GriffinRoostsFabric"
+    ],
+    "client": [
+      "net.satisfy.griffins_and_roosts.fabric.client.GriffinRoostsClientFabric"
+    ],
+    "modmenu": [
+      "net.satisfy.griffins_and_roosts.fabric.config.ModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "architectury": ">=13.0.8",
+    "foundation": ">=1.1.0",
+    "cloth-config": "*"
+  },
+  "mixins": [
+    "griffins_and_roosts.mixins.json"
+  ]
+}

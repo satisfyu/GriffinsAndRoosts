@@ -1,0 +1,33 @@
+{
+  "parent": "griffins_and_roosts:spot_griffin",
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:griffin_feed"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.tame_griffin"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.tame_griffin.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "griffins_and_roosts:griffin"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

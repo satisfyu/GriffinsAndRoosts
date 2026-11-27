@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+issueTrackerURL = "https://github.com/satisfyu/Let-s-Do-Hub"
+
+[[mixins]]
+config = "griffins_and_roosts.mixins.json"
+
+[[mods]]
+modId = "griffins_and_roosts"
+version = "${version}"
+displayName = "[Let's Do] Griffins & Roosts"
+authors = "satisfy"
+displayURL = "https://www.lets-do.ch"
+description = '''
+Tame wild Griffins, saddle them up and take to the skies.
+'''
+
+[[dependencies.griffins_and_roosts]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.griffins_and_roosts]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.griffins_and_roosts]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.griffins_and_roosts]]
+modId = "foundation"
+type = "required"
+versionRange = "[1.1.0,)"
+ordering = "AFTER"
+side = "BOTH"

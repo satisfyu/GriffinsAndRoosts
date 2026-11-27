@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:favorite_food",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.soulbound"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.soulbound.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "bond": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "bond_soulbound"
+      }
+    }
+  }
+}

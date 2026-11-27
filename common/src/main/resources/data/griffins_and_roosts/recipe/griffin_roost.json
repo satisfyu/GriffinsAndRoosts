@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "HHH",
+    "LLL"
+  ],
+  "key": {
+    "F": {
+      "item": "griffins_and_roosts:griffin_feather"
+    },
+    "H": {
+      "item": "minecraft:hay_block"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "result": {
+    "id": "griffins_and_roosts:griffin_roost",
+    "count": 1
+  }
+}

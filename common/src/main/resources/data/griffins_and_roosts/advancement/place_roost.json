@@ -1,0 +1,30 @@
+{
+  "parent": "griffins_and_roosts:tame_griffin",
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:griffin_roost"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.place_roost"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.place_roost.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "roost": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "griffins_and_roosts:griffin_roost"
+          }
+        ]
+      }
+    }
+  }
+}

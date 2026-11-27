@@ -1,0 +1,29 @@
+{
+  "parent": "griffins_and_roosts:root",
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:griffin_egg"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.find_egg"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.find_egg.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "griffins_and_roosts:griffin_egg"
+          }
+        ]
+      }
+    }
+  }
+}

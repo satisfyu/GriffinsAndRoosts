@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:take_route",
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:double_saddle"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.fly_together"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.fly_together.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "together": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "route_together"
+      }
+    }
+  }
+}

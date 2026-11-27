@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "griffins_and_roosts:item/griffin_feather" } }

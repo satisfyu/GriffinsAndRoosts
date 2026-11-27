@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LLL",
+    "LFL",
+    "L L"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "F": {
+      "item": "griffins_and_roosts:griffin_feather"
+    }
+  },
+  "result": {
+    "id": "griffins_and_roosts:griffin_rider_trousers",
+    "count": 1
+  }
+}

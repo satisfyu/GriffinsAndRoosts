@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:tame_griffin",
+  "display": {
+    "icon": {
+      "id": "minecraft:chicken"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.feed_griffin"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.feed_griffin.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "feed": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "feed"
+      }
+    }
+  }
+}

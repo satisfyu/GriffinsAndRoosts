@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "griffins_and_roosts:item/griffin_rider_jacket",
+    "layer1": "griffins_and_roosts:item/griffin_rider_jacket_overlay"
+  }
+}

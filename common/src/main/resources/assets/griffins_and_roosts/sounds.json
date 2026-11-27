@@ -1,0 +1,14 @@
+{
+  "griffin.wing_flap": {
+    "subtitle": "subtitles.griffins_and_roosts.griffin.wing_flap",
+    "sounds": ["griffins_and_roosts:griffin/wing_flap1", "griffins_and_roosts:griffin/wing_flap2", "griffins_and_roosts:griffin/wing_flap3", "griffins_and_roosts:griffin/wing_flap4", "griffins_and_roosts:griffin/wing_flap5", "griffins_and_roosts:griffin/wing_flap6"]
+  },
+  "griffin.shake": {
+    "subtitle": "subtitles.griffins_and_roosts.griffin.shake",
+    "sounds": ["griffins_and_roosts:griffin/shake1", "griffins_and_roosts:griffin/shake2", "griffins_and_roosts:griffin/shake3", "griffins_and_roosts:griffin/shake4"]
+  },
+  "griffin.warn": {
+    "subtitle": "subtitles.griffins_and_roosts.griffin.warn",
+    "sounds": ["griffins_and_roosts:griffin/warn"]
+  }
+}

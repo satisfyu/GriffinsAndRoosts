@@ -1,0 +1,43 @@
+{
+  "parent": "griffins_and_roosts:first_maneuver",
+  "display": {
+    "icon": {
+      "id": "griffins_and_roosts:flight_goggles"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.all_maneuvers"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.all_maneuvers.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "launch": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_launch"
+      }
+    },
+    "stop": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_stop"
+      }
+    },
+    "roll": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_roll"
+      }
+    },
+    "turn": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_turn"
+      }
+    }
+  }
+}

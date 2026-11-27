@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "cracks=0": {
+      "model": "griffins_and_roosts:block/griffin_egg"
+    },
+    "cracks=1": {
+      "model": "griffins_and_roosts:block/griffin_egg_slightly_cracked"
+    },
+    "cracks=2": {
+      "model": "griffins_and_roosts:block/griffin_egg_very_cracked"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:place_roost",
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.deliver_items"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.deliver_items.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "delivery": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "delivery"
+      }
+    }
+  }
+}

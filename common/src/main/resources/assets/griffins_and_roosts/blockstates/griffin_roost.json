@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,part=main": {
+      "model": "griffins_and_roosts:block/griffin_roost"
+    },
+    "facing=north,part=right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part"
+    },
+    "facing=north,part=top": {
+      "model": "griffins_and_roosts:block/griffin_roost_part"
+    },
+    "facing=north,part=top_right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part"
+    },
+    "facing=east,part=main": {
+      "model": "griffins_and_roosts:block/griffin_roost",
+      "y": 90
+    },
+    "facing=east,part=right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 90
+    },
+    "facing=east,part=top": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 90
+    },
+    "facing=east,part=top_right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 90
+    },
+    "facing=south,part=main": {
+      "model": "griffins_and_roosts:block/griffin_roost",
+      "y": 180
+    },
+    "facing=south,part=right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 180
+    },
+    "facing=south,part=top": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 180
+    },
+    "facing=south,part=top_right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 180
+    },
+    "facing=west,part=main": {
+      "model": "griffins_and_roosts:block/griffin_roost",
+      "y": 270
+    },
+    "facing=west,part=right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 270
+    },
+    "facing=west,part=top": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 270
+    },
+    "facing=west,part=top_right": {
+      "model": "griffins_and_roosts:block/griffin_roost_part",
+      "y": 270
+    }
+  }
+}

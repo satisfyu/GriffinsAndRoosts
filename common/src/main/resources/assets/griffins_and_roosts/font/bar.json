@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "griffins_and_roosts:font/bar.png",
+      "ascent": 5,
+      "height": 5,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\ue001": -1
+      }
+    }
+  ]
+}

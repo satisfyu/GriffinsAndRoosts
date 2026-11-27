@@ -1,0 +1,51 @@
+{
+  "parent": "griffins_and_roosts:tame_griffin",
+  "display": {
+    "icon": {
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.first_maneuver"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.first_maneuver.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "launch": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_launch"
+      }
+    },
+    "stop": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_stop"
+      }
+    },
+    "roll": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_roll"
+      }
+    },
+    "turn": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "maneuver_turn"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "launch",
+      "stop",
+      "roll",
+      "turn"
+    ]
+  ]
+}

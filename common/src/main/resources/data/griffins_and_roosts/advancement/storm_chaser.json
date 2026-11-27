@@ -1,0 +1,25 @@
+{
+  "parent": "griffins_and_roosts:first_maneuver",
+  "display": {
+    "icon": {
+      "id": "minecraft:lightning_rod"
+    },
+    "title": {
+      "translate": "advancement.griffins_and_roosts.storm_chaser"
+    },
+    "description": {
+      "translate": "advancement.griffins_and_roosts.storm_chaser.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "storm": {
+      "trigger": "griffins_and_roosts:griffin",
+      "conditions": {
+        "action": "storm_flight"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "net.satisfy.griffins_and_roosts.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.CameraMixin",
+    "client.EntityMixin",
+    "client.FogRendererMixin",
+    "client.GameRendererMixin",
+    "client.GuiMixin",
+    "client.HumanoidModelMixin",
+    "client.ItemInHandRendererMixin",
+    "client.LivingEntityRendererMixin"
+  ],
+  "mixins": [
+    "common.PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
